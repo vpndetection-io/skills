@@ -7,7 +7,7 @@ description: Adds a VPNDetection check to an app's sign-up, so accounts from VPN
 
 Check the address only where an account is created, never on every page, and let the sign-up through when the lookup fails: an outage of ours should not stop anyone registering.
 
-1. Find the handler that creates the account (a form action, a `POST` route, an auth library's sign-up endpoint) and the framework, then add the matching block below. Read the key from `VPNDETECTION_API_KEY`. Without one, lookups run on the free plan, which answers `is_vpn`, `is_tor` and `is_relay` with no cap.
+1. Find the handler that creates the account (a form action, a `POST` route, an auth library's sign-up endpoint) and the framework, then add the matching block below. Read the key from `VPNDETECTION_API_KEY`. Without one, lookups run on the free plan, which answers `is_vpn`, `is_tor` and `is_relay` up to a daily allowance; a free key answers every field on its organization's first lookups each day, and `is_tor` and `is_relay` with no cap after them.
 2. Work out where the client's address comes from before trusting it. Behind a proxy or CDN the socket peer is the proxy, so set the framework's trusted-proxy option, or read the header the edge overwrites (`CF-Connecting-IP` on Cloudflare). Never take the left-most `X-Forwarded-For` an edge of yours doesn't overwrite: the caller wrote it.
 3. With a paid key, offer to add residential proxies and datacenters (`is_resproxy` and `is_hosting`, `isResproxy` and `isHosting` in JavaScript and PHP). The free plan doesn't answer them, so on it they never match.
 4. Tell the user what now happens to a refused sign-up, and that the default refuses with a `403`, which they may prefer to replace with a message on the form or a flag for review.
