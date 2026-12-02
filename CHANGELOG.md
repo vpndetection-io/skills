@@ -2,6 +2,14 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.0.1 - 2026-12-02
+
+### Fixes
+
+- block-vpn-signups: past the day's allowance, the sign-up goes through ([`38dd92a`](https://github.com/vpndetection-io/skills/commit/38dd92a27fa474b7e5a727a0475bacd6e8eb3c37))
+- block-vpn-signups: a free key's first lookups each day answer proxies and hosting ([`8019c58`](https://github.com/vpndetection-io/skills/commit/8019c58692b9c6ac872781c62335eadba513734c))
+- block-vpn-signups: without a key, is_vpn comes up to a daily allowance ([`70c488e`](https://github.com/vpndetection-io/skills/commit/70c488efb7625313148fc3d174762aaeb05d69e0))
+
 ## 1.0.0 - 2026-11-23
 
 ### Features
