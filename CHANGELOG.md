@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.0.2 - 2026-12-04
+
+### Fixes
+
+- block-vpn-signups: a free key's quota, and the VPN flag without one ([`562851e`](https://github.com/vpndetection-io/skills/commit/562851eb6741172809c87795dbcf1a379c353f2e))
+
 ## 1.0.1 - 2026-12-02
 
 ### Fixes
