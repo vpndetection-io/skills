@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.1.0 - 2026-12-07
+
+### Features
+
+- Add integrate-vpndetection ([`fba9aa0`](https://github.com/vpndetection-io/skills/commit/fba9aa0e0a8e504f7bebb25c9b5638a55f629035))
+
 ## 1.0.2 - 2026-12-04
 
 ### Fixes
