@@ -14,6 +14,7 @@ The [skills](https://skills.sh) CLI asks which agents to install them into, and 
 
 ## What's in it
 
+- `integrate-vpndetection`: adds VPNDetection to any app end to end, following our instructions for coding agents: the official middleware or SDK for its stack, the key read from the environment, the check where sign-ups, logins or payments happen, and a test with a Tor exit.
 - `block-vpn-signups`: adds a sign-up check to a Next.js, Express, Better Auth, Django, Laravel or Rails app, refusing accounts from VPNs, Tor exits and relays (and residential proxies and datacenters, with a paid key) through our official libraries. It fails open, so an outage of ours never stops a sign-up.
 
 ## What it sends
