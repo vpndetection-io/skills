@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.1.1 - 2026-12-20
+
+### Fixes
+
+- block-vpn-signups: close three ways a sign-up got past the check ([`7c62b5c`](https://github.com/vpndetection-io/skills/commit/7c62b5c5c6757f7c318ad825e795596f61f3db32))
+
 ## 1.1.0 - 2026-12-07
 
 ### Features
