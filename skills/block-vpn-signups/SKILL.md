@@ -1,6 +1,6 @@
 ---
 name: block-vpn-signups
-description: Adds a VPNDetection check to an app's sign-up, so accounts from VPNs, Tor exits and relays (and residential proxies and datacenters, with a paid key) are refused, using the official library for Next.js, Express, Better Auth, Django, Laravel or Rails. Use when someone wants to block VPN or proxy sign-ups, stop fake or duplicate accounts, or add an IP check to a registration form.
+description: Adds a VPNDetection check to an app's sign-up, so accounts from VPNs, Tor nodes and privacy relays (and residential proxies and datacenters, with a paid key) are refused, using the official library for Next.js, Express, Better Auth, Django, Laravel or Rails. Use when someone wants to block VPN or proxy sign-ups, stop fake or duplicate accounts, or add an IP check to a registration form.
 ---
 
 # Block VPN and proxy sign-ups
