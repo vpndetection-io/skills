@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.1.2 - 2026-12-22
+
+### Fixes
+
+- Say "Tor node" where the skills said "Tor exit" ([`b52b31e`](https://github.com/vpndetection-io/skills/commit/b52b31ee71132079ab3ceb2990732e22c7a05bc2))
+
 ## 1.1.1 - 2026-12-20
 
 ### Fixes
