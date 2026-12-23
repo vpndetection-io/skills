@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.1.4 - 2026-12-23
+
+### Fixes
+
+- integrate-vpndetection: read the packages' pages where they are now ([`1e84665`](https://github.com/vpndetection-io/skills/commit/1e846650066a5e32fc22512c648d307e44b4e5f6))
+
 ## 1.1.3 - 2026-12-23
 
 ### Fixes
