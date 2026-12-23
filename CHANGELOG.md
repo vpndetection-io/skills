@@ -2,6 +2,13 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.1.3 - 2026-12-23
+
+### Fixes
+
+- integrate-vpndetection: ask before refusing anybody, and let relays through ([`1c1c485`](https://github.com/vpndetection-io/skills/commit/1c1c4854b7a711947c79accd171b62c41ba153f3))
+- block-vpn-signups: let privacy relays through ([`e32c68c`](https://github.com/vpndetection-io/skills/commit/e32c68c9554d78454f2dbb4dabd65d3569afd215))
+
 ## 1.1.2 - 2026-12-22
 
 ### Fixes
