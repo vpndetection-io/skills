@@ -2,6 +2,13 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.1.5 - 2026-12-30
+
+### Fixes
+
+- block-vpn-signups: list every page that has the sign-up form in the Next.js `matcher`. On one it left out, a visitor could write the answer themselves ([`3344529`](https://github.com/vpndetection-io/skills/commit/334452928e269b27d20131b1202ee4eb5d1f94e8))
+- README: say what to check in a Next.js app that the skill set up before this release ([`0934c4b`](https://github.com/vpndetection-io/skills/commit/0934c4b6f9fff56fd4161a62b21928ca853bba73))
+
 ## 1.1.4 - 2026-12-23
 
 ### Fixes
