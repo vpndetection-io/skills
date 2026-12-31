@@ -72,7 +72,7 @@ npx skills update
 
 **If you installed `block-vpn-signups` before 1.1.3**, the code it wrote refuses everybody on iCloud Private Relay, and whole offices whose traffic leaves through a company gateway. The new version lets them through, but it can't change code that's already in your app. Update, then ask your agent to "bring the sign-up check in line with block-vpn-signups".
 
-**If it set up a Next.js app before 1.1.5**, look at `matcher` in `proxy.ts` (`middleware.ts` on Next 15). It has to name every address your sign-up form is sent to, `/de/signup` as well as `/signup`. On one it misses, a visitor can send the lookup's answer along themselves, and a VPN gets in. Update and ask your agent the same.
+**If it set up a Next.js app before 1.1.6**, a VPN can sign up unchecked on any path that `matcher` in `proxy.ts` (`middleware.ts` on Next 15) doesn't name, `/de/signup` say: a visitor can send the lookup's answer along themselves. The new version runs on every page, and refuses a sign-up that no lookup was made for. **In Django and Rails**, look at `skip`, which went by paths that start with `/signup`. Update and ask your agent the same.
 
 `npx skills remove block-vpn-signups` takes one off again. Without npm, copy a folder from [`skills/`](skills) to where your agent looks for them, `.claude/skills` for Claude Code or `.agents/skills` for Codex.
 
