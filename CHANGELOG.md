@@ -2,6 +2,16 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.1.6 - 2026-12-31
+
+### Fixes
+
+- block-vpn-signups: on Next.js, check a sign-up on every page and refuse one that no lookup was made for. On a page that `matcher` didn't name, a visitor on a VPN could write the answer themselves. If you added the check with an earlier version, run the skill again ([`8d4d9f2`](https://github.com/vpndetection-io/skills/commit/8d4d9f2f0efadff6758b075b56d51ab89cfb39b4))
+- block-vpn-signups: on Next.js, say how to add the check to a proxy the app already has, and to a form that posts to a Route Handler ([`8d4d9f2`](https://github.com/vpndetection-io/skills/commit/8d4d9f2f0efadff6758b075b56d51ab89cfb39b4))
+- block-vpn-signups: in Django and Rails, check a sign-up under other paths, such as `/en/signup` and `/accounts/signup`. Those were let through with no lookup ([`8d4d9f2`](https://github.com/vpndetection-io/skills/commit/8d4d9f2f0efadff6758b075b56d51ab89cfb39b4))
+- block-vpn-signups: a Rails app on Rack 2 starts again ([`8d4d9f2`](https://github.com/vpndetection-io/skills/commit/8d4d9f2f0efadff6758b075b56d51ab89cfb39b4))
+- block-vpn-signups: say what to trust behind a load balancer in Express, and which other Better Auth sign-ups make accounts ([`8d4d9f2`](https://github.com/vpndetection-io/skills/commit/8d4d9f2f0efadff6758b075b56d51ab89cfb39b4))
+
 ## 1.1.5 - 2026-12-30
 
 ### Fixes
