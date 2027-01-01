@@ -145,7 +145,8 @@ VPNDETECTION = {
     # Django reads no forwarded header. 1 is the address the one proxy in front of you saw. Leave this out with
     # nothing in front, and on Cloudflare use header_ip_selector("CF-Connecting-IP").
     "ip_selector": xff_ip_selector(1),
-    # This takes /signup, /signup/ and /en/accounts/signup. Name the app's own path if it's another.
+    # This takes /signup, /signup/ and /en/accounts/signup, and no other path, such as /signups or /signup/<token>,
+    # whose sign-ups would all be refused. Read the app's routes and name each path a sign-up is posted to.
     "skip": lambda request: request.method != "POST" or not re.fullmatch(r"(/[^/]+)*/signup/?", request.path),
 }
 ```
@@ -221,6 +222,7 @@ config.vpndetection = {
   api_key: ENV["VPNDETECTION_API_KEY"],
   # This takes /signup, /signup/ and /en/accounts/signup (and .json if the app uses format suffixes). Name the
   # app's own path if it's another: for Devise, anchor `/users(?:\.[a-z]+)?/?\z` so `/users/sign_in` stays skipped.
+  # A sign-up posted to a path this doesn't take, such as /signups, is refused, so read the app's routes.
   # Rails routes //signup to the same action, so squeeze the slashes before comparing.
   skip: ->(request) { !request.post? || !request.path.squeeze("/").match?(%r{\A(/[^/]+)*/signup(?:\.[a-z]+)?/?\z}) },
 }
@@ -239,6 +241,8 @@ Then refuse in the registrations controller:
 before_action :refuse_vpn, only: :create
 
 def refuse_vpn
+  return if Rails.application.config.vpndetection[:enabled] == false # the middleware is off, as in tests
+
   lookup = VPNDetection::Rails.lookup(request)
   if lookup.nil? # `skip` left this path out. A lookup that failed is still here, with its error.
     Rails.logger.error("Sign-up refused, no lookup was made for #{request.path}: change skip to take it")
@@ -252,8 +256,6 @@ def refuse_vpn
   end
 end
 ```
-
-Have `skip` take every path that reaches this action, or everybody who signs up on one it misses is turned away.
 
 ## What it doesn't do
 
