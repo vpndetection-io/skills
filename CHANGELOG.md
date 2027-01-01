@@ -2,6 +2,14 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.1.7 - 2027-01-01
+
+### Fixes
+
+- block-vpn-signups: in Django and Rails, refuse a sign-up that no lookup was made for, on a path that `skip` leaves out. It used to get in. If your app posts a sign-up to another path, such as `/signups`, name it in `skip` ([`7c6929c`](https://github.com/vpndetection-io/skills/commit/7c6929cd3850a17640ad62b72508ac75b019e717), [`a126d02`](https://github.com/vpndetection-io/skills/commit/a126d02d201e10a369655b5a7e450e851ab291ce))
+- block-vpn-signups: in Django and Rails, `/signup-newsletter` and `/blog/signup/preview` cost no lookup ([`7c6929c`](https://github.com/vpndetection-io/skills/commit/7c6929cd3850a17640ad62b72508ac75b019e717))
+- block-vpn-signups: on Next.js, say how to keep the paths of a proxy the app already has ([`7c6929c`](https://github.com/vpndetection-io/skills/commit/7c6929cd3850a17640ad62b72508ac75b019e717))
+
 ## 1.1.6 - 2026-12-31
 
 ### Fixes
