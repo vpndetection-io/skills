@@ -74,6 +74,8 @@ npx skills update
 
 **If it set up a Next.js app before 1.1.6**, a VPN can sign up unchecked on any path that `matcher` in `proxy.ts` (`middleware.ts` on Next 15) doesn't name, `/de/signup` say: a visitor can send the lookup's answer along themselves. The new version runs on every page, and refuses a sign-up that no lookup was made for. **In Django and Rails**, look at `skip`, which went by paths that start with `/signup`. Update and ask your agent the same.
 
+**If it set up a Django or Rails app before 1.1.7**, a sign-up on a path that `skip` leaves out gets in unchecked, with no more than a line in the log. The new version refuses it. Update and ask your agent the same.
+
 `npx skills remove block-vpn-signups` takes one off again. Without npm, copy a folder from [`skills/`](skills) to where your agent looks for them, `.claude/skills` for Claude Code or `.agents/skills` for Codex.
 
 ## What leaves your machine
