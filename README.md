@@ -76,6 +76,8 @@ npx skills update
 
 **If it set up a Django or Rails app before 1.1.7**, a sign-up on a path that `skip` leaves out gets in unchecked, with no more than a line in the log. The new version refuses it. Update and ask your agent the same.
 
+**If it set up a Django or Rails app with 1.1.7**, the line it logs for a refused sign-up writes the request's path as it came, so a path with a line break in it could forge a second log line. Update and ask your agent the same.
+
 `npx skills remove block-vpn-signups` takes one off again. Without npm, copy a folder from [`skills/`](skills) to where your agent looks for them, `.claude/skills` for Claude Code or `.agents/skills` for Codex.
 
 ## What leaves your machine

@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.1.8 - 2027-01-02
+
+### Fixes
+
+- block-vpn-signups: in Django and Rails, the log line for a refused sign-up escapes the request's path, so a line break in a path can't forge a log line ([`70a52cf`](https://github.com/vpndetection-io/skills/commit/70a52cf370fb01dac667a639ab3006db2eff31ef))
+
 ## 1.1.7 - 2027-01-01
 
 ### Fixes
